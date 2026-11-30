@@ -1,0 +1,8 @@
+python-dotenv
+fastapi
+fastmcp
+langchain
+langchain-community
+langchain-groq
+mysql-connector-python
+langgraph
